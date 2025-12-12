@@ -1,0 +1,10 @@
+# Core dependencies for Simulation 5
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+scipy
+
+# Optional (only if using mapping/Geo functions):
+# geopandas
